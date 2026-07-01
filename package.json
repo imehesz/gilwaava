@@ -1,0 +1,16 @@
+{
+  "name": "gilwaava",
+  "productName": "GILWAAVA",
+  "version": "0.1.20260701",
+  "description": "GIF Importer Loader With An Anti Vulgar Acronym — search, download, and drag out GIFs via the GIPHY API",
+  "repository": "https://github.com/imehesz/gilwaava",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "package:win": "electron-packager . gilwaava --platform=win32 --arch=x64 --out=dist --overwrite --ignore=\"^/\\.env$\" --ignore=\"^/\\.env\\.example$\" --ignore=\"^/\\.gitignore$\" --ignore=\"^/dist(/|$)\""
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.0.1",
+    "electron": "^31.0.0"
+  }
+}

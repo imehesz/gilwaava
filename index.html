@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>GILWAAVA</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <form id="search-form">
+        <input
+          id="search-input"
+          type="text"
+          placeholder="Search GIPHY for gifs..."
+          autofocus
+        />
+        <button type="submit">Search</button>
+        <button type="button" id="settings-btn" title="Settings" aria-label="Settings">⚙</button>
+      </form>
+    </header>
+
+    <main>
+      <p id="status"></p>
+      <div id="results" class="grid"></div>
+    </main>
+
+    <div id="settings-modal" class="modal hidden">
+      <div class="modal-content">
+        <h2>Settings</h2>
+        <label for="api-key-input">GIPHY API Key</label>
+        <input type="text" id="api-key-input" placeholder="Paste your GIPHY API key" />
+        <p class="hint">
+          Get a free key at developers.giphy.com — create an app and use the "Beta key" for instant access.
+        </p>
+        <div class="modal-actions">
+          <button type="button" id="settings-cancel">Cancel</button>
+          <button type="button" id="settings-save">Save</button>
+        </div>
+
+        <hr class="modal-divider" />
+
+        <div id="about-section">
+          <h2>About</h2>
+          <p id="about-version"></p>
+          <p><a id="about-repo-link" href="#" target="_blank">View on GitHub</a></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>
